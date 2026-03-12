@@ -1,0 +1,4 @@
+interface:
+  display_name: "TD GitHub Obsidian Sync"
+  short_description: "Sync TD, GitHub, and Obsidian task state"
+  default_prompt: "Use $td-gh-obsidian-sync to align this TD item with GitHub and Obsidian before I start coding."

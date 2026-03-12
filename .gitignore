@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+profiles/browser-data/
+tmp/
+*.png
+*.pma

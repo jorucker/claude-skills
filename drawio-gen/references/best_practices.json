@@ -1,0 +1,204 @@
+{
+  "_source": "Compiled from vFunction Architecture Diagram Guide, C4 Model, AWS Architecture Diagram Guidelines, and information design principles",
+  "_url": "https://vfunction.com/blog/architecture-diagram-guide/",
+
+  "scoring_rubric": [
+    {
+      "id": "hierarchy_clarity",
+      "name": "Hierarchy Clarity",
+      "weight": 15,
+      "max_score": 15,
+      "description": "Containers clearly nest at correct depth. Container sizes proportional to content — no empty whitespace, no overflow. Hierarchy (Tenant > Region > OU > Account > VPC) is visually unambiguous.",
+      "pass_criteria": [
+        "No container overflows its parent bounding box",
+        "Container height ≥ content height + 2× padding",
+        "Nesting depth visually distinguishable (border weight, color, or label size varies by level)",
+        "Sibling containers are aligned (same Y baseline within a row)"
+      ],
+      "fail_signals": [
+        "Container too small for its children — children overflow or clip",
+        "Uniform styling across all container levels (impossible to tell region from OU)",
+        "Excessive blank space inside empty containers"
+      ]
+    },
+    {
+      "id": "label_readability",
+      "name": "Label Readability",
+      "weight": 12,
+      "max_score": 12,
+      "description": "All labels visible, non-overlapping, appropriately sized for their container. Icon labels below icons; container labels at top-left or top-center.",
+      "pass_criteria": [
+        "Service icon labels ≤ 16 characters (abbreviated if needed)",
+        "No label extends beyond its container boundary",
+        "Container labels at top — not overlapping with child content",
+        "Font size decreases with container depth (region > ou > account > vpc > subnet)"
+      ],
+      "fail_signals": [
+        "Labels overlap adjacent icons or containers",
+        "Label text wider than the icon slot",
+        "Labels cut off mid-word without abbreviation"
+      ]
+    },
+    {
+      "id": "connection_routing",
+      "name": "Connection Routing",
+      "weight": 15,
+      "max_score": 15,
+      "description": "Connections route logically with minimal visual crossings. Lines exit/enter icons at consistent attachment points. No lines cut through container boxes. Long-range connections (cross-region) visually distinct from short-range.",
+      "pass_criteria": [
+        "Connections only between service icons — never source/target a container box",
+        "Intra-region connections route within the region boundary",
+        "Cross-region connections route above or below container boxes (not through)",
+        "Edge arrowheads and colors match their semantic type (security=red, data=blue, etc.)"
+      ],
+      "fail_signals": [
+        "Lines visibly cross VPC or account container boxes",
+        "Connection lines overlap creating a tangled hairball",
+        "Same visual style used for both security and data connections",
+        "Long vertical or diagonal lines with no routing logic"
+      ]
+    },
+    {
+      "id": "visual_balance",
+      "name": "Visual Balance",
+      "weight": 10,
+      "max_score": 10,
+      "description": "No single region dominates the diagram disproportionately. Icon distribution roughly balanced. Horizontal extent reasonable — diagram should fit in a single viewport at 75% zoom.",
+      "pass_criteria": [
+        "All regions visible without extreme horizontal scrolling",
+        "No single OU 3× wider than its siblings without content justification",
+        "Icons distributed across the diagram — not all clustered in one corner"
+      ],
+      "fail_signals": [
+        "Primary region 5× wider than DR region with equivalent content",
+        "Most of diagram is blank whitespace on one side",
+        "All icons packed into one container while others are empty"
+      ]
+    },
+    {
+      "id": "color_semantics",
+      "name": "Color Semantics",
+      "weight": 10,
+      "max_score": 10,
+      "description": "Colors used consistently and meaningfully. AWS color palette: security/firewall = #DD344C (red), network = #8C4FFF (purple), compute/storage = #ED7100 (orange). Edge colors: security = red, data = blue, DR = green, mgmt = orange dashed.",
+      "pass_criteria": [
+        "Security services (ANFW, WAF, GuardDuty, KMS) use red (#DD344C)",
+        "Network services (TGW, DX, VPN, Route53) use purple (#8C4FFF)",
+        "Compute/storage services (EC2, S3, IGW, NAT) use orange (#ED7100 or #F58534)",
+        "Connection colors match semantic type consistently across all instances"
+      ],
+      "fail_signals": [
+        "Security services shown in orange (should be red)",
+        "Same edge color used for both security inspection and data replication",
+        "Random or inconsistent icon colors"
+      ]
+    },
+    {
+      "id": "information_density",
+      "name": "Information Density",
+      "weight": 8,
+      "max_score": 8,
+      "description": "Diagram contains the right amount of information — enough to convey architecture but not so much it overwhelms. Connectivity diagram shows network topology, not application internals.",
+      "pass_criteria": [
+        "Every visible element serves a purpose in the current diagram type",
+        "Connectivity diagram focuses on network services (TGW, DX, ANFW, VPN) not application details",
+        "Annotation boxes add context without repeating what's visually obvious"
+      ],
+      "fail_signals": [
+        "Same information shown redundantly (icon + annotation repeating same text)",
+        "Application-layer services shown in a network connectivity diagram",
+        "Diagram so sparse it looks like a draft"
+      ]
+    },
+    {
+      "id": "empty_container_handling",
+      "name": "Empty Container Handling",
+      "weight": 10,
+      "max_score": 10,
+      "description": "Empty OUs/accounts not shown as blank boxes taking up space. Either: omit entirely, collapse to minimal size with 'No workloads in scope' annotation, or show them with a visible placeholder text.",
+      "pass_criteria": [
+        "Empty OUs collapsed to minimum height (≤ 60px) OR hidden",
+        "Empty containers have placeholder text if shown",
+        "No row of 3+ empty OU boxes at the same level"
+      ],
+      "fail_signals": [
+        "Core, Governance, Foundation OUs shown as large blank boxes",
+        "Empty accounts take up same space as populated accounts",
+        "Blank space in empty containers equal to or larger than content in populated ones"
+      ]
+    },
+    {
+      "id": "service_placement",
+      "name": "Service Placement Correctness",
+      "weight": 10,
+      "max_score": 10,
+      "description": "Services placed inside their correct logical container. Network services inside Network OU. Security services inside Security OU or account. No floating services outside all containers.",
+      "pass_criteria": [
+        "TGW, DX, VPN, Route53 inside Network OU (not at region or root level)",
+        "ANFW, WAF, GuardDuty associated with their account/VPC",
+        "No services floating outside all containers",
+        "Services above their child containers (not below them)"
+      ],
+      "fail_signals": [
+        "TGW placed at region level instead of Network OU",
+        "Services below VPC boxes within the same OU",
+        "Services floating outside the tenant boundary"
+      ]
+    },
+    {
+      "id": "cross_region_clarity",
+      "name": "Cross-Region Connection Clarity",
+      "weight": 5,
+      "max_score": 5,
+      "description": "Inter-region and inter-cloud connections visually distinct. Long-range connections labeled with the path type (SD-WAN, VPN, DX).",
+      "pass_criteria": [
+        "Cross-cloud connections (AWS→Azure) labeled with technology",
+        "Cross-region connections use data_blue or success_green edge type",
+        "Intra-region connections use standard or security_red"
+      ],
+      "fail_signals": [
+        "Cross-cloud connection unlabeled",
+        "Same style for 10m intra-VPC and 1000km inter-region connections"
+      ]
+    },
+    {
+      "id": "title_and_context",
+      "name": "Title and Context",
+      "weight": 5,
+      "max_score": 5,
+      "description": "Diagram has a clear descriptive title. Annotations at the bottom provide flow context. On-prem environment labeled. Cloud provider regions labeled.",
+      "pass_criteria": [
+        "Tenant wrapper has a descriptive title (not just 'Architecture Diagram')",
+        "On-prem container labeled with company/DC name",
+        "Region labels include cloud provider + region code (e.g., 'AWS N. Virginia (USE1)')",
+        "At least one annotation explaining a key traffic flow"
+      ],
+      "fail_signals": [
+        "No title on the main container",
+        "Regions labeled only with codes (no provider)",
+        "No annotations at all"
+      ]
+    }
+  ],
+
+  "scoring_thresholds": {
+    "excellent": 90,
+    "good": 75,
+    "acceptable": 60,
+    "needs_work": 40,
+    "poor": 0
+  },
+
+  "improvement_priority": [
+    "connection_routing",
+    "hierarchy_clarity",
+    "empty_container_handling",
+    "service_placement",
+    "label_readability",
+    "color_semantics",
+    "visual_balance",
+    "information_density",
+    "cross_region_clarity",
+    "title_and_context"
+  ]
+}

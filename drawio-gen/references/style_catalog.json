@@ -1,0 +1,358 @@
+{
+  "_comment": "Canonical draw.io style strings extracted from HLCLoudPlatform3.0.drawio. All shape names, colors, and edge patterns are verbatim from the reference file.",
+  "_reference": "/Users/jorucker/Downloads/HLCLoudPlatform3.0.drawio",
+  "_drawio_version": "29.6.1",
+
+  "canvas": {
+    "grid": 1,
+    "gridSize": 10,
+    "guides": 1,
+    "shadow": 0,
+    "math": 0,
+    "pageWidth": 850,
+    "pageHeight": 1100,
+    "dx": 6076,
+    "dy": 1409
+  },
+
+  "colors": {
+    "security_red":     "#DD344C",
+    "network_purple":   "#8C4FFF",
+    "compute_orange":   "#ED7100",
+    "gateway_orange":   "#F58534",
+    "user_orange":      "#FF6A00",
+    "mgmt_edge_fill":   "#ffe6cc",
+    "mgmt_edge_stroke": "#d79b00",
+    "security_edge_fill":   "#f8cecc",
+    "security_edge_stroke": "#b85450",
+    "data_edge_fill":   "#dae8fc",
+    "data_edge_stroke": "#6c8ebf",
+    "success_edge_fill":   "#d5e8d4",
+    "success_edge_stroke": "#82b366",
+    "neutral_edge_fill":   "#f5f5f5",
+    "neutral_edge_stroke": "#666666",
+    "subnet_border":    "#B3B3B3",
+    "annotation_blue":  "#1003C1",
+    "annotation_green": "#008200",
+    "annotation_red":   "#FF0800"
+  },
+
+  "font": {
+    "family": "Helvetica",
+    "sizes": {
+      "tenant": 14,
+      "region": 12,
+      "ou": 12,
+      "account": 10,
+      "vpc": 10,
+      "subnet": 8,
+      "icon_label": 12,
+      "edge_label": 8,
+      "annotation": 10,
+      "callout_detail": 8,
+      "tiny": 6,
+      "small": 7
+    }
+  },
+
+  "shapes": {
+    "waf": {
+      "label": "WAF",
+      "fillColor": "#DD344C",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.waf",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.waf;rounded=0;fontFamily=Helvetica;"
+    },
+    "transit_gateway": {
+      "label": "Transit Gateway",
+      "fillColor": "#8C4FFF",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.transit_gateway",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.transit_gateway;rounded=0;fontFamily=Helvetica;"
+    },
+    "elastic_load_balancing": {
+      "label": "ELB",
+      "fillColor": "#ED7100",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.elastic_load_balancing",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.elastic_load_balancing;rounded=0;fontFamily=Helvetica;"
+    },
+    "network_firewall": {
+      "label": "Network Firewall",
+      "fillColor": "#DD344C",
+      "strokeColor": "none",
+      "shape": "mxgraph.aws4.network_firewall_endpoints",
+      "style": "sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.network_firewall_endpoints;"
+    },
+    "internet_gateway": {
+      "label": "IGW",
+      "fillColor": "#F58534",
+      "strokeColor": "default",
+      "shape": "mxgraph.aws3.internet_gateway",
+      "style": "outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.internet_gateway;fillColor=#F58534;gradientColor=none;rounded=0;strokeColor=default;fontFamily=Helvetica;fontSize=12;fontColor=default;"
+    },
+    "end_user": {
+      "label": "End User",
+      "fillColor": "#FF6A00",
+      "strokeColor": "none",
+      "shape": "mxgraph.alibaba_cloud.user",
+      "style": "points=[];aspect=fixed;html=1;align=center;shadow=0;dashed=0;fillColor=#FF6A00;strokeColor=none;shape=mxgraph.alibaba_cloud.user;rounded=0;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;"
+    },
+    "internet_cloud": {
+      "label": "Internet",
+      "fillColor": "default",
+      "strokeColor": "default",
+      "image": "img/lib/active_directory/internet_cloud.svg",
+      "style": "image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=right;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/internet_cloud.svg;rounded=0;strokeColor=default;verticalAlign=top;fontFamily=Helvetica;fontSize=14;fontColor=default;fillColor=default;"
+    },
+    "nat_gateway": {
+      "label": "NAT GW",
+      "fillColor": "#ED7100",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.nat_gateway",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.nat_gateway;rounded=0;fontFamily=Helvetica;"
+    },
+    "iam_identity_center": {
+      "label": "IAM Identity Center",
+      "fillColor": "#DD344C",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.identity_and_access_management_iam",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.identity_and_access_management_iam;rounded=0;fontFamily=Helvetica;"
+    },
+    "direct_connect": {
+      "label": "Direct Connect",
+      "fillColor": "#8C4FFF",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.direct_connect",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.direct_connect;rounded=0;fontFamily=Helvetica;"
+    },
+    "route53": {
+      "label": "Route 53",
+      "fillColor": "#8C4FFF",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.route_53",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.route_53;rounded=0;fontFamily=Helvetica;"
+    },
+    "shield": {
+      "label": "Shield",
+      "fillColor": "#DD344C",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.shield",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.shield;rounded=0;fontFamily=Helvetica;"
+    },
+    "cloudtrail": {
+      "label": "CloudTrail",
+      "fillColor": "#ED7100",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.cloudtrail",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudtrail;rounded=0;fontFamily=Helvetica;"
+    },
+    "guardduty": {
+      "label": "GuardDuty",
+      "fillColor": "#DD344C",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.guardduty",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.guardduty;rounded=0;fontFamily=Helvetica;"
+    },
+    "kms": {
+      "label": "KMS",
+      "fillColor": "#DD344C",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.key_management_service",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#DD344C;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.key_management_service;rounded=0;fontFamily=Helvetica;"
+    },
+    "s3": {
+      "label": "S3",
+      "fillColor": "#ED7100",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.s3",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;rounded=0;fontFamily=Helvetica;"
+    },
+    "ec2": {
+      "label": "EC2",
+      "fillColor": "#ED7100",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.ec2",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;rounded=0;fontFamily=Helvetica;"
+    },
+    "vpn_gateway": {
+      "label": "VPN GW",
+      "fillColor": "#8C4FFF",
+      "strokeColor": "#ffffff",
+      "resIcon": "mxgraph.aws4.vpn_gateway",
+      "style": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.vpn_gateway;rounded=0;fontFamily=Helvetica;"
+    },
+    "generic_aws4": {
+      "_comment": "Template — replace {FILL_COLOR} and {RES_ICON} for any aws4 resource icon",
+      "style_template": "sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor={FILL_COLOR};strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon={RES_ICON};rounded=0;fontFamily=Helvetica;"
+    }
+  },
+
+  "containers": {
+    "tenant": {
+      "_comment": "Top-level cloud tenant wrapper — solid border, label top-left",
+      "style": "rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;"
+    },
+    "region_primary": {
+      "_comment": "Primary region — dashed border, label top-left, Helvetica 12",
+      "style": "rounded=0;whiteSpace=wrap;html=1;strokeColor=default;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;dashed=1;"
+    },
+    "region_dr": {
+      "_comment": "DR region — same as primary region",
+      "style": "rounded=0;whiteSpace=wrap;html=1;strokeColor=default;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;dashed=1;"
+    },
+    "ou": {
+      "_comment": "OU container — solid border, center-top label, Helvetica 12",
+      "style": "rounded=0;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=top;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;"
+    },
+    "account": {
+      "_comment": "AWS account — solid border, center-top label, Helvetica 10",
+      "style": "rounded=0;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=default;fillColor=default;"
+    },
+    "vpc": {
+      "_comment": "VPC — solid border, center-top label, Helvetica 10",
+      "style": "rounded=0;whiteSpace=wrap;html=1;strokeColor=default;align=center;verticalAlign=top;fontFamily=Helvetica;fontSize=10;fontColor=default;fillColor=default;"
+    },
+    "subnet": {
+      "_comment": "Subnet — dashed border dashPattern 8 8, font 6, #B3B3B3 border",
+      "style": "rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fontSize=6;verticalAlign=top;strokeColor=#B3B3B3;"
+    },
+    "subnet_small": {
+      "_comment": "Compact subnet label, left-aligned, font 7",
+      "style": "rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;verticalAlign=top;align=left;fontSize=7;"
+    },
+    "security_zone": {
+      "_comment": "Security zone / grouping — no fill, dashed, left-aligned",
+      "style": "rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;verticalAlign=top;align=left;"
+    },
+    "generic": {
+      "style": "rounded=0;whiteSpace=wrap;html=1;"
+    }
+  },
+
+  "edges": {
+    "standard": {
+      "_comment": "Default orthogonal flow — right-angle routing, auto exit/entry points",
+      "style": "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=10;fontColor=default;"
+    },
+    "standard_small": {
+      "style": "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;"
+    },
+    "mgmt_dashed": {
+      "_comment": "Management / control-plane — dashed orange orthogonal",
+      "style": "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;dashed=1;"
+    },
+    "security_red": {
+      "_comment": "Security inspection path — red orthogonal",
+      "style": "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#f8cecc;strokeColor=#b85450;"
+    },
+    "security_red_dashed": {
+      "style": "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#f8cecc;strokeColor=#b85450;dashed=1;"
+    },
+    "data_blue": {
+      "_comment": "Data / replication path — blue orthogonal",
+      "style": "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;"
+    },
+    "success_green": {
+      "_comment": "DR failover / success path — green orthogonal",
+      "style": "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#d5e8d4;strokeColor=#82b366;"
+    },
+    "neutral_dashed": {
+      "_comment": "Informational / out-of-band reference — dashed orthogonal",
+      "style": "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;"
+    },
+    "no_arrow": {
+      "_comment": "Association line, no arrowhead",
+      "style": "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;"
+    },
+    "classic_arrow": {
+      "style": "edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;"
+    }
+  },
+
+  "text": {
+    "standard": {
+      "style": "text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;"
+    },
+    "small": {
+      "style": "text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=8;fontColor=default;"
+    },
+    "tiny": {
+      "style": "text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=6;fontColor=default;"
+    },
+    "label_left": {
+      "style": "text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fontColor=default;"
+    }
+  },
+
+  "annotations": {
+    "auth_path_blue": {
+      "_comment": "Numbered auth/flow step callout — blue",
+      "style": "rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontColor=#1003C1;strokeColor=light-dark(#3529cc, #ededed);"
+    },
+    "dr_path_green": {
+      "_comment": "DR / backup path annotation — green",
+      "style": "rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontColor=#008200;strokeColor=light-dark(#098900,#EDEDED);"
+    },
+    "warning_red": {
+      "_comment": "Risk / warning annotation — red",
+      "style": "rounded=0;whiteSpace=wrap;html=1;strokeColor=default;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=12;fontColor=#FF0800;fillColor=default;"
+    },
+    "step_circle_blue": {
+      "_comment": "Numbered circle for step indicators",
+      "style": "ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=light-dark(#001eff, #ededed);"
+    },
+    "step_circle_green": {
+      "style": "ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=light-dark(#1B8700,#EDEDED);"
+    },
+    "step_circle_bold": {
+      "style": "ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontStyle=1"
+    }
+  },
+
+  "layout": {
+    "icon_size": { "w": 40, "h": 40 },
+    "icon_label_height": 20,
+    "icon_bounding_box": { "w": 80, "h": 60 },
+    "container_padding": 20,
+    "region_gap": 40,
+    "account_gap": 30,
+    "ou_gap": 20,
+    "subnet_height": 20,
+    "subnet_gap": 4,
+    "min_vpc_width": 280,
+    "min_account_width": 320,
+    "min_region_padding": 40
+  },
+
+  "diagram_types": {
+    "connectivity": {
+      "source_docs": ["connectivity_architecture.md"],
+      "required_shapes": ["transit_gateway", "network_firewall", "internet_gateway", "waf", "elastic_load_balancing", "direct_connect", "end_user", "internet_cloud"],
+      "required_containers": ["tenant", "region_primary", "region_dr", "ou", "vpc"],
+      "show_traffic_flows": true,
+      "show_auth_annotations": true
+    },
+    "ou-structure": {
+      "source_docs": ["ou_structure.md"],
+      "required_shapes": ["iam_identity_center", "guardduty", "cloudtrail"],
+      "required_containers": ["tenant", "region_primary", "ou", "account"],
+      "show_traffic_flows": false,
+      "show_auth_annotations": false
+    },
+    "reference": {
+      "source_docs": ["reference_architecture.md"],
+      "required_shapes": ["transit_gateway", "network_firewall", "waf", "internet_gateway", "iam_identity_center"],
+      "required_containers": ["tenant", "region_primary", "region_dr", "ou", "account", "vpc"],
+      "show_traffic_flows": true,
+      "show_auth_annotations": true
+    },
+    "full": {
+      "source_docs": ["reference_architecture.md", "connectivity_architecture.md", "ou_structure.md", "zero_trust_security.md", "resiliency_dr.md"],
+      "required_shapes": "all",
+      "required_containers": "all",
+      "show_traffic_flows": true,
+      "show_auth_annotations": true
+    }
+  }
+}
